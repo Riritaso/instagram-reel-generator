@@ -1,0 +1,28 @@
+# Gemini API Configuration
+model_name: "imagen-3.0-generate-001"
+image_size: "1K"
+
+# Output Directories
+output_image_dir: "output/images"
+output_video_dir: "output/videos"
+
+# Instagram Reels Specifications
+reel_width: 1080
+reel_height: 1920
+default_fps: 30
+
+# API Settings
+max_retries: 3
+retry_backoff_min: 4
+retry_backoff_max: 10
+api_call_delay: 0.5
+
+# Video Encoding Settings
+video_codec: "libx264"
+video_bitrate: "8000k"
+audio_codec: "aac"
+
+# Default Scene Settings
+default_scene_duration: 3.0
+default_transition_type: "fade"
+transition_duration: 0.5

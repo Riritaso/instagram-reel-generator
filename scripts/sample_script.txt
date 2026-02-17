@@ -1,0 +1,22 @@
+=== METADATA ===
+title: Beautiful Nature Journey
+duration_per_scene: 3
+transition_type: fade
+
+=== SCENE 1 ===
+prompt: A stunning sunrise over a calm ocean, golden rays of light reflecting on gentle waves, photorealistic, cinematic lighting, peaceful atmosphere
+duration: 3.5
+
+=== SCENE 2 ===
+prompt: Close-up of hands holding a steaming cup of coffee in a cozy cafe, warm ambient lighting, shallow depth of field, professional photography
+duration: 3.0
+
+=== SCENE 3 ===
+prompt: A winding mountain road through autumn forest, vibrant orange and red leaves, aerial drone shot, epic landscape photography
+duration: 4.0
+
+=== SCENE 4 ===
+prompt: City skyline at dusk with twinkling lights, purple and pink sky, urban photography, modern architecture silhouettes
+duration: 3.5
+
+=== END ===
